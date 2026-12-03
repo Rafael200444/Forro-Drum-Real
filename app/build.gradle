@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'br.forro.drumpads'; compileSdk 35
+ defaultConfig { applicationId 'br.forro.drumpads'; minSdk 23; targetSdk 34; versionCode 2; versionName '2.0' }
+}
